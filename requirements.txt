@@ -1,0 +1,41 @@
+## 🛠️ Requirements / Dependencies
+
+This project requires the following Python libraries:
+
+```txt
+requests==2.31.0
+matplotlib==3.8.0
+seaborn==0.12.2
+
+pip install -r requirements.txt
+
+This projects needs a API: 
+
+-Go to OpenWeatherMap
+-and create a free account.
+-Generate an API key.
+-Replace the API_KEY in the script with your key:
+API_KEY = "your_api_key_here"
+
+Edit the CITY variable in the script to the city you want to check:
+CITY = "Jaipur"
+
+In your terminal (inside the project folder), run:
+python weather_visualization.py
+
+Change Chart Style or Size
+
+You can customize:
+
+plt.figure(figsize=(width, height))       #Change chart size
+sns.set(style="darkgrid")                  # Change Seaborn style
+plt.bar(..., color="red")                  # Change bar color
+
+A chart pops up showing:
+
+Temperature (°C) | Humidity (%) | Pressure (hPa)
+
+✅ Tips
+Make sure your internet connection is active (to fetch API data)
+Replace the city name with any valid city supported by OpenWeatherMap
+You can re-run the script anytime to get updated real-time data
